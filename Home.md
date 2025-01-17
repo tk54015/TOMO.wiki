@@ -65,6 +65,7 @@ Cilj ispitivanja komponenti je provjera osnovnih funkcionalnosti implementiranih
     "role": "ROLE_ADMIN"
 }."
 
+***
 **2. Ažuriranje korisnika** ( ovaj korak se nastavlja na prijasnji)
 
  Ulaz: Web Stranica: http://localhost:5173 , 
@@ -107,6 +108,7 @@ Cilj ispitivanja komponenti je provjera osnovnih funkcionalnosti implementiranih
  1. ID = 5
  1. Dobiti podatke o postojećem korisniku
 - **Očekivani izlaz**: "
+
 {
     "timestamp": "2025-01-17T04:42:30.819+00:00",
     "status": 404,
