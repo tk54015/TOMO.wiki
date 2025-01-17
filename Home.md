@@ -403,7 +403,7 @@ Session ID: 893aac06ccb3a401c616da98aa91d6f4
 **3. Uređivanje profila:**
 
  Ulaz: Web Stranica: https://progici2front-62a5e06d95e8.herokuapp.com , 
-       Email = "imeprezime@gmail.com", Lozinka = "**********".
+       Odabrani jezik: Španjolski
 
 
 ***
@@ -411,13 +411,15 @@ Session ID: 893aac06ccb3a401c616da98aa91d6f4
 
 - **Koraci**:
  1. Otvoriti aplikaciju na zadanoj adresi
- 1. Kliknuti gumb za prijavu
- 1. Odabrati prijavu preko google-a
- 1. Unijeti email i lozinku
- 1. Nastaviti dalje sa prijavom
- 1. Korisnik je preusmjeren na pocetnu stranicu
+ 1. Kliknuti na profil
+ 1. Odabrati uredi profil
+ 1. Kliknuti na polje za dodavanje jezika
+ 1. Odabrati željeni jezik
+ 1. Spremiti ažurirane podatke
+ 1. Vratiti se na popis ucitelja
 
-- **Očekivani izlaz**: "Prijava uspješna."
+
+- **Očekivani izlaz**: "Podatci uspješno ažurirani."
 <details>
   <summary>PRIKAŽI CIJELI KOD</summary>
 
@@ -513,13 +515,13 @@ public class Profil3 {
 
 - **Koraci**:
  1. Otvoriti aplikaciju na zadanoj adresi
- 1. Kliknuti gumb za prijavu
- 1. Odabrati prijavu preko google-a
- 1. Unijeti email i lozinku
- 1. Nastaviti dalje sa prijavom
- 1. Korisnik je preusmjeren na pocetnu stranicu
+ 1. Kliknuti popis svih ucitelja
+ 1. Odabrati gumb za sortiranje
+ 1. Unijeti min i max cijene
+ 1. Kliknuti izvan prozora
+ 1. Korisnik je dobio sortirani popis ucitelja
 
-- **Očekivani izlaz**: "Prijava uspješna."
+- **Očekivani izlaz**: "Sortirani popis ucitelja."
 <details>
   <summary>PRIKAŽI CIJELI KOD</summary>
 
