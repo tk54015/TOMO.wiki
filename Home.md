@@ -601,7 +601,7 @@ public class Sorting {
 			    e.printStackTrace();
 			}
 		 //Min price
-		 driver.findElement(By.xpath("/html/body/div/div/div[1]/div/div[2]/label[2]/div/input[1]")).sendKeys("10");
+		 driver.findElement(By.xpath("/html/body/div/div/div[1]/div/div[2]/label[2]/div/input[1]")).sendKeys("6");
 		 try {
 			    Thread.sleep(2000); // Wait for 2 seconds
 			} catch (InterruptedException e) {
@@ -629,15 +629,16 @@ public class Sorting {
 <details>
   <summary>PRIKAŽI SLIKE</summary>
 
-![Snimka zaslona 2025-01-17 023300](https://github.com/user-attachments/assets/318a335b-7e88-42c2-b30a-86934cb63676)
+![Snimka zaslona 2025-01-17 030256](https://github.com/user-attachments/assets/db0f809c-df2b-4692-9e4e-67b310828198)
 
-![Snimka zaslona 2025-01-17 023347](https://github.com/user-attachments/assets/99217bb8-a8df-4deb-aaba-584c244cd5fe)
+![Snimka zaslona 2025-01-17 030504](https://github.com/user-attachments/assets/28a3c3e2-e94d-475d-a4af-82e67e8f2ca9)
 
-![Snimka zaslona 2025-01-17 023419](https://github.com/user-attachments/assets/01481c62-b3ff-458d-8e10-0e547af6d138)
 
-![Snimka zaslona 2025-01-17 023443](https://github.com/user-attachments/assets/bf0a5f1e-e34d-4c3f-a836-cd9971c3cec6)
+![Snimka zaslona 2025-01-17 030317](https://github.com/user-attachments/assets/d3599584-3e56-4a69-b51c-64f93e79127d)
 
-![Snimka zaslona 2025-01-17 023505](https://github.com/user-attachments/assets/52049c7c-b7a2-41d5-8b79-899a45a088bb)
+![Snimka zaslona 2025-01-17 030446](https://github.com/user-attachments/assets/0b7179b6-a021-4c6b-a1cc-89d2415c9e33)
+
+
 
 </details>
 
