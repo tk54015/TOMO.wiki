@@ -238,18 +238,23 @@ public class TryOut {
 
 2. **Rubni uvjet – nevažeća lozinka:**
 
-*** Ulaz**: Korisničko ime = "[user@example.com](mailto:user@example.com)", Lozinka = "malimedo".
+ Ulaz: Web Stranica: https://progici2front-62a5e06d95e8.herokuapp.com , 
+       Email = "imeprezime@gmail.com", Lozinka = "**********".
 
-* **Koraci:**
 
-1. Unijeti podatke u formu za prijavu.
+***
 
-1. Kliknuti na "Prijava".
 
-1. Provjeriti je li prikazana poruka o grešci.
+- **Koraci**:
+ 1. Otvoriti aplikaciju na zadanoj adresi
+ 1. Kliknuti gumb za prijavu
+ 1. Odabrati prijavu preko google-a
+ 1. Unijeti email i lozinku
+ 1. Kliknuti na "Prijava".
+ 1. Provjeriti je li prikazana poruka o grešci.
 
 <details>
-  <summary>Click to view code</summary>
+  <summary>PRIKAŽI CIJELI KOD</summary>
 
 ```java
 public class HelloWorld {
@@ -263,8 +268,7 @@ public class HelloWorld {
 <details>
   <summary>PRIKAŽI SLIKE</summary>
 
-```java
-```
+
 </details>
 
 * **Očekivani izlaz**: "Pogrešno korisničko ime ili lozinka."
