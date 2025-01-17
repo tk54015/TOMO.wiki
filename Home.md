@@ -41,6 +41,142 @@ Cilj ispitivanja komponenti je provjera osnovnih funkcionalnosti implementiranih
 
 4. U Gitu moraju biti dostupni izvorni kodovi ispitnih slučajeva.
 
+***
+
+**1. Trenutni korisnik**
+
+ Ulaz: Web Stranica: http://localhost:5173 , 
+       Cookie = cookie koji dobijemo nakon sto se ulogiramo sa korisnickim racunom.
+
+
+***
+- **Koraci**:
+ 1. Pokrenuti aplikaciju
+ 1. Otvoriti web stranicu aplikacije
+ 1. Ulogirati se u aplikaciju
+ 1. Dobiveni cookie spremiti u postman
+ 1. Isprobati GET endpoint /trenutnikorisnik
+
+- **Očekivani izlaz**: "{
+    "id": 1,
+    "name": "Tomo",
+    "email": "tomislavk4444@gmail.com",
+    "picture": "http://example.com/johndoe.jpg",
+    "role": "ROLE_ADMIN"
+}."
+
+**1. Trenutni korisnik**
+
+ Ulaz: Web Stranica: http://localhost:5173 , 
+       Cookie = cookie koji dobijemo nakon sto se ulogiramo sa korisnickim racunom.
+
+
+***
+- **Koraci**:
+ 1. Pokrenuti aplikaciju
+ 1. Otvoriti web stranicu aplikacije
+ 1. Ulogirati se u aplikaciju
+ 1. Dobiveni cookie spremiti u postman
+ 1. Isprobati GET endpoint /trenutnikorisnik
+
+- **Očekivani izlaz**: "{
+    "id": 1,
+    "name": "Tomo",
+    "email": "tomislavk4444@gmail.com",
+    "picture": "http://example.com/johndoe.jpg",
+    "role": "ROLE_ADMIN"
+}."
+
+**1. Trenutni korisnik**
+
+ Ulaz: Web Stranica: http://localhost:5173 , 
+       Cookie = cookie koji dobijemo nakon sto se ulogiramo sa korisnickim racunom.
+
+
+***
+- **Koraci**:
+ 1. Pokrenuti aplikaciju
+ 1. Otvoriti web stranicu aplikacije
+ 1. Ulogirati se u aplikaciju
+ 1. Dobiveni cookie spremiti u postman
+ 1. Isprobati GET endpoint /trenutnikorisnik
+
+- **Očekivani izlaz**: "{
+    "id": 1,
+    "name": "Tomo",
+    "email": "tomislavk4444@gmail.com",
+    "picture": "http://example.com/johndoe.jpg",
+    "role": "ROLE_ADMIN"
+}."
+
+**1. Trenutni korisnik**
+
+ Ulaz: Web Stranica: http://localhost:5173 , 
+       Cookie = cookie koji dobijemo nakon sto se ulogiramo sa korisnickim racunom.
+
+
+***
+- **Koraci**:
+ 1. Pokrenuti aplikaciju
+ 1. Otvoriti web stranicu aplikacije
+ 1. Ulogirati se u aplikaciju
+ 1. Dobiveni cookie spremiti u postman
+ 1. Isprobati GET endpoint /trenutnikorisnik
+
+- **Očekivani izlaz**: "{
+    "id": 1,
+    "name": "Tomo",
+    "email": "tomislavk4444@gmail.com",
+    "picture": "http://example.com/johndoe.jpg",
+    "role": "ROLE_ADMIN"
+}."
+
+**1. Trenutni korisnik**
+
+ Ulaz: Web Stranica: http://localhost:5173 , 
+       Cookie = cookie koji dobijemo nakon sto se ulogiramo sa korisnickim racunom.
+
+
+***
+- **Koraci**:
+ 1. Pokrenuti aplikaciju
+ 1. Otvoriti web stranicu aplikacije
+ 1. Ulogirati se u aplikaciju
+ 1. Dobiveni cookie spremiti u postman
+ 1. Isprobati GET endpoint /trenutnikorisnik
+
+- **Očekivani izlaz**: "{
+    "id": 1,
+    "name": "Tomo",
+    "email": "tomislavk4444@gmail.com",
+    "picture": "http://example.com/johndoe.jpg",
+    "role": "ROLE_ADMIN"
+}."
+
+**1. Trenutni korisnik**
+
+ Ulaz: Web Stranica: http://localhost:5173 , 
+       Cookie = cookie koji dobijemo nakon sto se ulogiramo sa korisnickim racunom.
+
+
+***
+- **Koraci**:
+ 1. Pokrenuti aplikaciju
+ 1. Otvoriti web stranicu aplikacije
+ 1. Ulogirati se u aplikaciju
+ 1. Dobiveni cookie spremiti u postman
+ 1. Isprobati GET endpoint /trenutnikorisnik
+
+- **Očekivani izlaz**: "{
+    "id": 1,
+    "name": "Tomo",
+    "email": "tomislavk4444@gmail.com",
+    "picture": "http://example.com/johndoe.jpg",
+    "role": "ROLE_ADMIN"
+}."
+
+
+
 ## Ispitivanje sustava
 
 Cilj ispitivanja sustava je testiranje ponašanja cijelog sustava u uvjetima stvarnog korištenja, uz posebnu pažnju na međusobnu povezanost svih komponenti. Ispitivanje treba obuhvatiti sve aspekte sustava i njegovu interakciju s korisnicima.
