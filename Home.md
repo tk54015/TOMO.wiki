@@ -65,29 +65,34 @@ Cilj ispitivanja komponenti je provjera osnovnih funkcionalnosti implementiranih
     "role": "ROLE_ADMIN"
 }."
 
-**1. Trenutni korisnik**
+**2. Ažuriranje korisnika** ( ovaj korak se nastavlja na prijasnji)
 
  Ulaz: Web Stranica: http://localhost:5173 , 
        Cookie = cookie koji dobijemo nakon sto se ulogiramo sa korisnickim racunom.
+       Name: novo ime, Slika: novi url slike
 
+{
+  "picture": null,
+  "name": "Tomo Kragi"
+}
+            
 
 ***
 - **Koraci**:
- 1. Pokrenuti aplikaciju
- 1. Otvoriti web stranicu aplikacije
- 1. Ulogirati se u aplikaciju
- 1. Dobiveni cookie spremiti u postman
- 1. Isprobati GET endpoint /trenutnikorisnik
+ 1. Poslati POST request za azuriranje podataka
+ 1. Unijeti novo ime i novu sliku ( ime / slika smiju biti null)
+ 1. Provjeriti jesu li spremljene promijene
 
-- **Očekivani izlaz**: "{
+- **Očekivani izlaz**: "
+{
     "id": 1,
-    "name": "Tomo",
+    "name": "Tomo Kragi",
     "email": "tomislavk4444@gmail.com",
-    "picture": "http://example.com/johndoe.jpg",
+    "picture": null,
     "role": "ROLE_ADMIN"
-}."
+}"
 
-**1. Trenutni korisnik**
+**3. Vracanje podataka o korisniku po ID-u**
 
  Ulaz: Web Stranica: http://localhost:5173 , 
        Cookie = cookie koji dobijemo nakon sto se ulogiramo sa korisnickim racunom.
@@ -95,16 +100,24 @@ Cilj ispitivanja komponenti je provjera osnovnih funkcionalnosti implementiranih
 
 ***
 - **Koraci**:
- 1. Pokrenuti aplikaciju
- 1. Otvoriti web stranicu aplikacije
- 1. Ulogirati se u aplikaciju
- 1. Dobiveni cookie spremiti u postman
- 1. Isprobati GET endpoint /trenutnikorisnik
+ 1. Poslati GET request za dohvat podataka o korisniku
+ 1. ID = 20
+ 1. Izvješće o pogrešci : Not found
+ 1. Poslati GET request za dohvat podataka o korisniku
+ 1. ID = 5
+ 1. Dobiti podatke o postojećem korisniku
+- **Očekivani izlaz**: "
+{
+    "timestamp": "2025-01-17T04:42:30.819+00:00",
+    "status": 404,
+    "error": "Not Found",
+    "path": "/korisnici/20"
+}
 
-- **Očekivani izlaz**: "{
-    "id": 1,
-    "name": "Tomo",
-    "email": "tomislavk4444@gmail.com",
+{
+    "id": 5,
+    "name": "Marija Doe",
+    "email": "Marija.doe@example.com",
     "picture": "http://example.com/johndoe.jpg",
     "role": "ROLE_ADMIN"
 }."
