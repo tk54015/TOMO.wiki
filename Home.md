@@ -101,7 +101,8 @@ Npr. Detaljan opis koraka koje Selenium izvršava:
 
 **1. Formular za prijavu:**
 
-> > u dokumentaciji obavezna su specifičnija ispitivanja vaše aplikacije! - Ulaz: Korisničko ime = "[user@fer.ugnz.hr](mailto:user@fer.ugnz.hr)", Lozinka = "password123".
+ Ulaz: Web Stranica: https://progici2front-62a5e06d95e8.herokuapp.com , 
+       Email = "imeprezime@gmail.com", Lozinka = "**********".
 
 
 ***
