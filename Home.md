@@ -629,14 +629,15 @@ public class Sorting {
 <details>
   <summary>PRIKAŽI SLIKE</summary>
 
-![Snimka zaslona 2025-01-17 030256](https://github.com/user-attachments/assets/db0f809c-df2b-4692-9e4e-67b310828198)
+![Snimka zaslona 2025-01-17 030256](https://github.com/user-attachments/assets/6da86592-1a77-49fd-9669-346dc1a0810f)
 
-![Snimka zaslona 2025-01-17 030504](https://github.com/user-attachments/assets/28a3c3e2-e94d-475d-a4af-82e67e8f2ca9)
+![Snimka zaslona 2025-01-17 030317](https://github.com/user-attachments/assets/54d4fe35-b5ee-44c1-a9cd-10ed853fc22c)
+
+![Snimka zaslona 2025-01-17 030446](https://github.com/user-attachments/assets/ebddeaaa-00f3-43a8-bf8d-c08b645ef4be)
+
+![Snimka zaslona 2025-01-17 030504](https://github.com/user-attachments/assets/1e6075a6-8b33-46d7-a8d0-22fc2b2b1c37)
 
 
-![Snimka zaslona 2025-01-17 030317](https://github.com/user-attachments/assets/d3599584-3e56-4a69-b51c-64f93e79127d)
-
-![Snimka zaslona 2025-01-17 030446](https://github.com/user-attachments/assets/0b7179b6-a021-4c6b-a1cc-89d2415c9e33)
 
 
 
