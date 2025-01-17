@@ -108,19 +108,11 @@ Npr. Detaljan opis koraka koje Selenium izvršava:
 
 
 - **Koraci**:
-
-  1.  Pokrenuti aplikaciju. 
-1. assa
-1. aas
-1. aas
-
-  1.  Kliknuti na "Prijava".
-
-  1.  Unijeti korisničko ime i lozinku.
-
-  1.  Kliknuti na "Prijava".
-
-  1.  Provjeriti je li korisnik preusmjeren na početnu stranicu.
+  1. Pokrenuti aplikaciju
+  1. Kliknuti gumb za prijavu
+  1. Odabrati prijavu preko google-a
+  1. Unijeti email i lozinku
+  1. Nastaviti dalje sa prijavom
 
 - **Očekivani izlaz**: "Prijava uspješna."
 <details>
