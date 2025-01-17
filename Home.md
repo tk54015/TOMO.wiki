@@ -97,7 +97,7 @@ Npr. Detaljan opis koraka koje Selenium izvršava:
 
 * * Preporučuje se za složenije testove, koji zahtijevaju detaljno prilagodbu i automatizaciju.
 
-**Primjeri ispitivanjasa Seleniumom:**
+**Primjeri ispitivanja sa Seleniumom:**
 
 **1. Formular za prijavu:**
 
@@ -118,6 +118,17 @@ Npr. Detaljan opis koraka koje Selenium izvršava:
   4.  Provjeriti je li korisnik preusmjeren na početnu stranicu.
 
 - **Očekivani izlaz**: "Prijava uspješna."
+<details>
+  <summary>Click to view code</summary>
+
+```java
+public class HelloWorld {
+    public static void main(String[] args) {
+        System.out.println("Hello, world!");
+    }
+}
+```
+</details>
 
 
 ***
