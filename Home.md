@@ -99,6 +99,8 @@ Npr. Detaljan opis koraka koje Selenium izvršava:
 
 **Primjeri ispitivanja sa Seleniumom:**
 
+***
+
 **1. Formular za prijavu:**
 
  Ulaz: Web Stranica: https://progici2front-62a5e06d95e8.herokuapp.com , 
