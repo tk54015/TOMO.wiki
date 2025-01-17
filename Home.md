@@ -108,11 +108,11 @@ Npr. Detaljan opis koraka koje Selenium izvršava:
 
 
 - **Koraci**:
-  1. Pokrenuti aplikaciju
-  1. Kliknuti gumb za prijavu
-  1. Odabrati prijavu preko google-a
-  1. Unijeti email i lozinku
-  1. Nastaviti dalje sa prijavom
+ 1. Pokrenuti aplikaciju
+ 1. Kliknuti gumb za prijavu
+ 1. Odabrati prijavu preko google-a
+ 1. Unijeti email i lozinku
+ 1. Nastaviti dalje sa prijavom
 
 - **Očekivani izlaz**: "Prijava uspješna."
 <details>
