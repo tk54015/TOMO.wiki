@@ -394,7 +394,7 @@ Session ID: 893aac06ccb3a401c616da98aa91d6f4
 	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:368)
 	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:362)
 	at UI.TryOutFalse.main(TryOutFalse.java:77)
-<details>
+
   
 
 * **Očekivani izlaz**: "Pogrešno korisničko ime ili lozinka."
