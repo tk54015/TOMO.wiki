@@ -402,6 +402,251 @@ Session ID: 893aac06ccb3a401c616da98aa91d6f4
 
 * **Očekivani izlaz**: "Pogrešno korisničko ime ili lozinka."
 
+***
+
+**3. Uređivanje profila:**
+
+ Ulaz: Web Stranica: https://progici2front-62a5e06d95e8.herokuapp.com , 
+       Email = "imeprezime@gmail.com", Lozinka = "**********".
+
+
+***
+
+
+- **Koraci**:
+ 1. Otvoriti aplikaciju na zadanoj adresi
+ 1. Kliknuti gumb za prijavu
+ 1. Odabrati prijavu preko google-a
+ 1. Unijeti email i lozinku
+ 1. Nastaviti dalje sa prijavom
+ 1. Korisnik je preusmjeren na pocetnu stranicu
+
+- **Očekivani izlaz**: "Prijava uspješna."
+<details>
+  <summary>PRIKAŽI CIJELI KOD</summary>
+
+```java
+package UI;
+
+import org.openqa.selenium.firefox.FirefoxDriver;
+import org.openqa.selenium.WebDriver;
+import org.openqa.selenium.WebElement;
+import org.openqa.selenium.logging.LogEntries;
+import org.openqa.selenium.logging.LogEntry;
+import java.time.Duration;
+
+import org.openqa.selenium.By;
+import org.openqa.selenium.Keys;
+import org.openqa.selenium.chrome.ChromeDriver;
+import org.openqa.selenium.chrome.ChromeOptions;
+
+public class TryOut {
+	public static void main(String[] args) {
+
+        // Step 1: Set the path to the ChromeDriver executable
+        System.setProperty("webdriver.chrome.driver", "C:\\131.0.6778.69 chromedriver-win32\\chromedriver-win32\\chromedriver.exe"); // Update with the actual path
+
+        // Step 2: Initialize the WebDriver (ChromeDriver)
+        ChromeOptions options = new ChromeOptions();
+        options.setExperimentalOption("debuggerAddress", "localhost:9222");
+        ChromeDriver driver = new ChromeDriver(options);
+
+		driver.get("https://progici2front-62a5e06d95e8.herokuapp.com/");
+		driver.manage().timeouts().implicitlyWait(Duration.ofMillis(5000));
+		 driver.getTitle();
+		 
+		 //try out Login
+		 driver.findElement(By.xpath("/html/body/div/nav/div/div[2]/a/button")).click();
+		 try {
+			    Thread.sleep(2000); // Wait for 2 seconds
+			} catch (InterruptedException e) {
+			    e.printStackTrace();
+			}
+		 //try out Login
+		 driver.findElement(By.xpath("/html/body/div/div/div/div[3]/a[2]")).click();
+		 try {
+			    Thread.sleep(2000); // Wait for 2 seconds
+			} catch (InterruptedException e) {
+			    e.printStackTrace();
+			}
+		 // Let's Login
+	        WebElement emailField = driver.findElement(By.xpath("/html/body/div[1]/div[1]/div[2]/c-wiz/div/div[2]/div/div/div[1]/form/span/section/div/div/div[1]/div/div[1]/div/div[1]/input"));
+	        
+	        emailField.clear();  // Clear any pre-filled email
+	        emailField.click();  // Make sure the field is focused
+	        emailField.sendKeys("privatniemail");  // First part of the email
+	        //emailField.sendKeys(Keys.SHIFT);  // Hold Shift for '@'
+	        emailField.sendKeys("@");  // Type '@' symbol
+	        emailField.sendKeys("gmail.com");  // Rest of the email
+	        try { Thread.sleep(2000); } catch (InterruptedException e) { e.printStackTrace(); }
+		 try {
+			    Thread.sleep(2000); // Wait for 2 seconds
+			} catch (InterruptedException e) {
+			    e.printStackTrace();
+			}
+		 driver.findElement(By.xpath("/html/body/div[1]/div[1]/div[2]/c-wiz/div/div[3]/div/div[1]/div/div/button/span")).click();
+		 try {
+			    Thread.sleep(2000); // Wait for 2 seconds
+			} catch (InterruptedException e) {
+			    e.printStackTrace();
+			}
+		 //Lets Login
+		 driver.findElement(By.xpath("/html/body/div[1]/div[1]/div[2]/c-wiz/div/div[2]/div/div/div[1]/form/span/section[2]/div/div/div[1]/div[1]/div/div/div/div/div[1]/div/div[1]/input")).sendKeys("privatnaZaporka");
+		 try {
+			    Thread.sleep(2000); // Wait for 2 seconds
+			} catch (InterruptedException e) {
+			    e.printStackTrace();
+			}
+		 driver.findElement(By.xpath("/html/body/div[1]/div[1]/div[2]/c-wiz/div/div[3]/div/div[1]/div/div/button/span")).click();
+		 try {
+			    Thread.sleep(2000); // Wait for 2 seconds
+			} catch (InterruptedException e) {
+			    e.printStackTrace();
+			}
+		 //driver.findElement(By.xpath("/html/body/div[1]/div[1]/div[2]/c-wiz/div/div[3]/div/div/div[2]/div/div/button/span")).click();
+		 try {
+			    Thread.sleep(2000); // Wait for 2 seconds
+			} catch (InterruptedException e) {
+			    e.printStackTrace();
+			}
+	        // Dobijanje logova iz browsera
+	        LogEntries logs = driver.manage().logs().get("browser");
+	        for (LogEntry entry : logs) {
+	            System.out.println(entry.getMessage());
+	        }
+	
+	
+	
+	}
+
+}
+
+```
+</details>
+
+<details>
+  <summary>PRIKAŽI SLIKE</summary>
+
+![Snimka zaslona 2025-01-17 023300](https://github.com/user-attachments/assets/318a335b-7e88-42c2-b30a-86934cb63676)
+
+![Snimka zaslona 2025-01-17 023347](https://github.com/user-attachments/assets/99217bb8-a8df-4deb-aaba-584c244cd5fe)
+
+![Snimka zaslona 2025-01-17 023419](https://github.com/user-attachments/assets/01481c62-b3ff-458d-8e10-0e547af6d138)
+
+![Snimka zaslona 2025-01-17 023443](https://github.com/user-attachments/assets/bf0a5f1e-e34d-4c3f-a836-cd9971c3cec6)
+
+![Snimka zaslona 2025-01-17 023505](https://github.com/user-attachments/assets/52049c7c-b7a2-41d5-8b79-899a45a088bb)
+
+</details>
+
+***
+
+**4. Sortiranje učitelja**
+
+ Ulaz: Web Stranica: https://progici2front-62a5e06d95e8.herokuapp.com , 
+       MinCijena = "10", MaxCijena = "17".
+
+
+***
+
+
+- **Koraci**:
+ 1. Otvoriti aplikaciju na zadanoj adresi
+ 1. Kliknuti gumb za prijavu
+ 1. Odabrati prijavu preko google-a
+ 1. Unijeti email i lozinku
+ 1. Nastaviti dalje sa prijavom
+ 1. Korisnik je preusmjeren na pocetnu stranicu
+
+- **Očekivani izlaz**: "Prijava uspješna."
+<details>
+  <summary>PRIKAŽI CIJELI KOD</summary>
+
+```java
+package UI;
+
+import org.openqa.selenium.firefox.FirefoxDriver;
+import org.openqa.selenium.WebDriver;
+import org.openqa.selenium.WebElement;
+
+import java.time.Duration;
+
+import org.openqa.selenium.By;
+import org.openqa.selenium.Keys;
+import org.openqa.selenium.chrome.ChromeDriver;
+import org.openqa.selenium.chrome.ChromeOptions;
+
+public class Sorting {
+	public static void main(String[] args) {
+
+        // Step 1: Set the path to the ChromeDriver executable
+        System.setProperty("webdriver.chrome.driver", "C:\\131.0.6778.69 chromedriver-win32\\chromedriver-win32\\chromedriver.exe"); // Update with the actual path
+
+        // Step 2: Initialize the WebDriver (ChromeDriver)
+        ChromeOptions options = new ChromeOptions();
+        options.setExperimentalOption("debuggerAddress", "localhost:9222");
+        ChromeDriver driver = new ChromeDriver(options);
+
+		driver.get("https://progici2front-62a5e06d95e8.herokuapp.com/");
+		driver.manage().timeouts().implicitlyWait(Duration.ofMillis(5000));
+		 driver.getTitle();
+		 //Try out Ucitelji
+		 driver.findElement(By.xpath("/html/body/div/nav/div/div[1]/a[1]")).click();
+		 try {
+			    Thread.sleep(2000); // Wait for 2 seconds
+			} catch (InterruptedException e) {
+			    e.printStackTrace();
+			}
+		 //Try out Filter
+		 driver.findElement(By.xpath("/html/body/div/div/div[1]/div/div/button[1]")).click();
+		 try {
+			    Thread.sleep(2000); // Wait for 2 seconds
+			} catch (InterruptedException e) {
+			    e.printStackTrace();
+			}
+		 //Min price
+		 driver.findElement(By.xpath("/html/body/div/div/div[1]/div/div[2]/label[2]/div/input[1]")).sendKeys("10");
+		 try {
+			    Thread.sleep(2000); // Wait for 2 seconds
+			} catch (InterruptedException e) {
+			    e.printStackTrace();
+			}
+		 // Max price
+		 driver.findElement(By.xpath("/html/body/div/div/div[1]/div/div[2]/label[2]/div/input[2]")).sendKeys("17");
+		 try {
+			    Thread.sleep(2000); // Wait for 2 seconds
+			} catch (InterruptedException e) {
+			    e.printStackTrace();
+			}
+		 // Klikni izvan
+		 driver.findElement(By.xpath("/html/body/div/div")).click();
+		 try {
+			    Thread.sleep(2000); // Wait for 2 seconds
+			} catch (InterruptedException e) {
+			    e.printStackTrace();
+			}
+	}
+}
+```
+</details>
+
+<details>
+  <summary>PRIKAŽI SLIKE</summary>
+
+![Snimka zaslona 2025-01-17 023300](https://github.com/user-attachments/assets/318a335b-7e88-42c2-b30a-86934cb63676)
+
+![Snimka zaslona 2025-01-17 023347](https://github.com/user-attachments/assets/99217bb8-a8df-4deb-aaba-584c244cd5fe)
+
+![Snimka zaslona 2025-01-17 023419](https://github.com/user-attachments/assets/01481c62-b3ff-458d-8e10-0e547af6d138)
+
+![Snimka zaslona 2025-01-17 023443](https://github.com/user-attachments/assets/bf0a5f1e-e34d-4c3f-a836-cd9971c3cec6)
+
+![Snimka zaslona 2025-01-17 023505](https://github.com/user-attachments/assets/52049c7c-b7a2-41d5-8b79-899a45a088bb)
+
+</details>
+
+
+
 **Prezentacija rezultata**
 
 Za oba tipa ispitivanja (komponenti i sustava) potrebno je:
