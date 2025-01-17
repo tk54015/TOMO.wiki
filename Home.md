@@ -200,7 +200,7 @@ Cilj ispitivanja komponenti je provjera osnovnih funkcionalnosti implementiranih
     "path": "/azurirajucitelja"
 }."
 
-**1. Trenutni korisnik**
+**6. Internall Server Error**
 
  Ulaz: Web Stranica: http://localhost:5173 , 
        Cookie = cookie koji dobijemo nakon sto se ulogiramo sa korisnickim racunom.
@@ -211,17 +211,19 @@ Cilj ispitivanja komponenti je provjera osnovnih funkcionalnosti implementiranih
  1. Pokrenuti aplikaciju
  1. Otvoriti web stranicu aplikacije
  1. Ulogirati se u aplikaciju
- 1. Dobiveni cookie spremiti u postman
- 1. Isprobati GET endpoint /trenutnikorisnik
+ 1. Azurirati podatke o učeniku
+ 1. Isprobati POST endpoint /azurirajucenika
+ 1. Vrijednost jezika je null
+ 1. Izbacuje nam grešku
+
+
 
 - **Očekivani izlaz**: "{
-    "id": 1,
-    "name": "Tomo",
-    "email": "tomislavk4444@gmail.com",
-    "picture": "http://example.com/johndoe.jpg",
-    "role": "ROLE_ADMIN"
+    "timestamp": "2025-01-17T06:52:53.916+00:00",
+    "status": 500,
+    "error": "Internal Server Error",
+    "path": "/azurirajucenika"
 }."
-
 
 
 ## Ispitivanje sustava
