@@ -114,6 +114,7 @@ Npr. Detaljan opis koraka koje Selenium izvršava:
  1. Odabrati prijavu preko google-a
  1. Unijeti email i lozinku
  1. Nastaviti dalje sa prijavom
+ 1. Korisnik je preusmjeren na pocetnu stranicu
 
 - **Očekivani izlaz**: "Prijava uspješna."
 <details>
@@ -218,6 +219,12 @@ public class TryOut {
 ```
 </details>
 
+<details>
+  <summary>PRIKAŽI SLIKE</summary>
+
+```java
+```
+</details>
 
 ***
 
@@ -242,6 +249,14 @@ public class HelloWorld {
         System.out.println("Hello, world!");
     }
 }
+```
+</details>
+
+<details>
+  <summary>PRIKAŽI SLIKE</summary>
+
+```java
+```
 </details>
 
 * **Očekivani izlaz**: "Pogrešno korisničko ime ili lozinka."
