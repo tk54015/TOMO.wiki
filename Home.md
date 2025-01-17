@@ -540,7 +540,7 @@ public class TryOut {
 **4. Sortiranje učitelja**
 
  Ulaz: Web Stranica: https://progici2front-62a5e06d95e8.herokuapp.com , 
-       MinCijena = "10", MaxCijena = "17".
+       MinCijena = "6", MaxCijena = "17".
 
 
 ***
