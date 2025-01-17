@@ -1,5 +1,5 @@
 TOMO
-`
+
 <details>
   <summary>Click to view code</summary>
 
@@ -9,9 +9,3 @@ public class HelloWorld {
         System.out.println("Hello, world!");
     }
 }
-
-``
-sddddddsdds
-`
-TOMO
-Welcome to the TOMO wiki!
