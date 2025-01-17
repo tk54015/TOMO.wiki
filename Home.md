@@ -109,7 +109,7 @@ Npr. Detaljan opis koraka koje Selenium izvršava:
 
 
 - **Koraci**:
- 1. Pokrenuti aplikaciju
+ 1. Otvoriti aplikaciju na zadanoj adresi
  1. Kliknuti gumb za prijavu
  1. Odabrati prijavu preko google-a
  1. Unijeti email i lozinku
@@ -120,11 +120,101 @@ Npr. Detaljan opis koraka koje Selenium izvršava:
   <summary>PRIKAŽI CIJELI KOD</summary>
 
 ```java
-public class HelloWorld {
-    public static void main(String[] args) {
-        System.out.println("Hello, world!");
-    }
+package UI;
+
+import org.openqa.selenium.firefox.FirefoxDriver;
+import org.openqa.selenium.WebDriver;
+import org.openqa.selenium.WebElement;
+import org.openqa.selenium.logging.LogEntries;
+import org.openqa.selenium.logging.LogEntry;
+import java.time.Duration;
+
+import org.openqa.selenium.By;
+import org.openqa.selenium.Keys;
+import org.openqa.selenium.chrome.ChromeDriver;
+import org.openqa.selenium.chrome.ChromeOptions;
+
+public class TryOut {
+	public static void main(String[] args) {
+
+        // Step 1: Set the path to the ChromeDriver executable
+        System.setProperty("webdriver.chrome.driver", "C:\\131.0.6778.69 chromedriver-win32\\chromedriver-win32\\chromedriver.exe"); // Update with the actual path
+
+        // Step 2: Initialize the WebDriver (ChromeDriver)
+        ChromeOptions options = new ChromeOptions();
+        options.setExperimentalOption("debuggerAddress", "localhost:9222");
+        ChromeDriver driver = new ChromeDriver(options);
+
+		driver.get("https://progici2front-62a5e06d95e8.herokuapp.com/");
+		driver.manage().timeouts().implicitlyWait(Duration.ofMillis(5000));
+		 driver.getTitle();
+		 
+		 //try out Login
+		 driver.findElement(By.xpath("/html/body/div/nav/div/div[2]/a/button")).click();
+		 try {
+			    Thread.sleep(2000); // Wait for 2 seconds
+			} catch (InterruptedException e) {
+			    e.printStackTrace();
+			}
+		 //try out Login
+		 driver.findElement(By.xpath("/html/body/div/div/div/div[3]/a[2]")).click();
+		 try {
+			    Thread.sleep(2000); // Wait for 2 seconds
+			} catch (InterruptedException e) {
+			    e.printStackTrace();
+			}
+		 // Let's Login
+	        WebElement emailField = driver.findElement(By.xpath("/html/body/div[1]/div[1]/div[2]/c-wiz/div/div[2]/div/div/div[1]/form/span/section/div/div/div[1]/div/div[1]/div/div[1]/input"));
+	        
+	        emailField.clear();  // Clear any pre-filled email
+	        emailField.click();  // Make sure the field is focused
+	        emailField.sendKeys("privatniemail");  // First part of the email
+	        //emailField.sendKeys(Keys.SHIFT);  // Hold Shift for '@'
+	        emailField.sendKeys("@");  // Type '@' symbol
+	        emailField.sendKeys("gmail.com");  // Rest of the email
+	        try { Thread.sleep(2000); } catch (InterruptedException e) { e.printStackTrace(); }
+		 try {
+			    Thread.sleep(2000); // Wait for 2 seconds
+			} catch (InterruptedException e) {
+			    e.printStackTrace();
+			}
+		 driver.findElement(By.xpath("/html/body/div[1]/div[1]/div[2]/c-wiz/div/div[3]/div/div[1]/div/div/button/span")).click();
+		 try {
+			    Thread.sleep(2000); // Wait for 2 seconds
+			} catch (InterruptedException e) {
+			    e.printStackTrace();
+			}
+		 //Lets Login
+		 driver.findElement(By.xpath("/html/body/div[1]/div[1]/div[2]/c-wiz/div/div[2]/div/div/div[1]/form/span/section[2]/div/div/div[1]/div[1]/div/div/div/div/div[1]/div/div[1]/input")).sendKeys("privatnaZaporka");
+		 try {
+			    Thread.sleep(2000); // Wait for 2 seconds
+			} catch (InterruptedException e) {
+			    e.printStackTrace();
+			}
+		 driver.findElement(By.xpath("/html/body/div[1]/div[1]/div[2]/c-wiz/div/div[3]/div/div[1]/div/div/button/span")).click();
+		 try {
+			    Thread.sleep(2000); // Wait for 2 seconds
+			} catch (InterruptedException e) {
+			    e.printStackTrace();
+			}
+		 //driver.findElement(By.xpath("/html/body/div[1]/div[1]/div[2]/c-wiz/div/div[3]/div/div/div[2]/div/div/button/span")).click();
+		 try {
+			    Thread.sleep(2000); // Wait for 2 seconds
+			} catch (InterruptedException e) {
+			    e.printStackTrace();
+			}
+	        // Dobijanje logova iz browsera
+	        LogEntries logs = driver.manage().logs().get("browser");
+	        for (LogEntry entry : logs) {
+	            System.out.println(entry.getMessage());
+	        }
+	
+	
+	
+	}
+
 }
+
 ```
 </details>
 
