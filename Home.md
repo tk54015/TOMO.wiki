@@ -139,6 +139,7 @@ Cilj ispitivanja komponenti je provjera osnovnih funkcionalnosti implementiranih
  1. Isprobati GET endpoint /trenutniucitelj
 
 - **Očekivani izlaz**: "
+```
 <!DOCTYPE html>
 <html lang="en">
 
@@ -169,6 +170,7 @@ Cilj ispitivanja komponenti je provjera osnovnih funkcionalnosti implementiranih
 </body>
 
 </html>."
+```
 
 **5. Dodavanje ocjene ucitelju**
 
