@@ -172,26 +172,32 @@ Cilj ispitivanja komponenti je provjera osnovnih funkcionalnosti implementiranih
 </html>."
 ```
 
-**5. Dodavanje ocjene ucitelju**
+**5. Bad request**
 
  Ulaz: Web Stranica: http://localhost:5173 , 
        Cookie = cookie koji dobijemo nakon sto se ulogiramo sa korisnickim racunom.
-
+{
+  "godineIskustva": 10,
+  "kvalifikacija": "Doktorat",
+  "stilPoducavanja": "Gramatičko_prijevodna_metodatt",
+  "satnica": 50.0,
+  "jezici": ["Kineski", "Engleski","Hindski"]
+}
 
 ***
 - **Koraci**:
  1. Pokrenuti aplikaciju
- 1. Otvoriti web stranicu aplikacije
- 1. Ulogirati se u aplikaciju
- 1. Dobiveni cookie spremiti u postman
- 1. Isprobati GET endpoint /trenutnikorisnik
+ 1. Poslati POST request za azuriranje ucitelja
+ 1. Nazalost postoji tipfeler u imenu stila poducavanja
+ 1. Dobijemo poruku o iznimci
 
-- **Očekivani izlaz**: "{
-    "id": 1,
-    "name": "Tomo",
-    "email": "tomislavk4444@gmail.com",
-    "picture": "http://example.com/johndoe.jpg",
-    "role": "ROLE_ADMIN"
+
+- **Očekivani izlaz**: "
+{
+    "timestamp": "2025-01-17T06:33:36.876+00:00",
+    "status": 400,
+    "error": "Bad Request",
+    "path": "/azurirajucitelja"
 }."
 
 **1. Trenutni korisnik**
