@@ -487,15 +487,16 @@ public class Profil3 {
 <details>
   <summary>PRIKAŽI SLIKE</summary>
 
-![Snimka zaslona 2025-01-17 023300](https://github.com/user-attachments/assets/318a335b-7e88-42c2-b30a-86934cb63676)
+![Snimka zaslona 2025-01-17 041319](https://github.com/user-attachments/assets/7b47a083-5fd3-4f1f-9abc-d0ba0899105b)
 
-![Snimka zaslona 2025-01-17 023347](https://github.com/user-attachments/assets/99217bb8-a8df-4deb-aaba-584c244cd5fe)
+![Snimka zaslona 2025-01-17 041429](https://github.com/user-attachments/assets/1c99a382-54c7-4d25-96f8-f6eb3daaa00f)
 
-![Snimka zaslona 2025-01-17 023419](https://github.com/user-attachments/assets/01481c62-b3ff-458d-8e10-0e547af6d138)
+![Snimka zaslona 2025-01-17 041536](https://github.com/user-attachments/assets/d86357c6-2b2d-48a1-ba2c-7dd339d05033)
 
-![Snimka zaslona 2025-01-17 023443](https://github.com/user-attachments/assets/bf0a5f1e-e34d-4c3f-a836-cd9971c3cec6)
+![Snimka zaslona 2025-01-17 041611](https://github.com/user-attachments/assets/c6e86eb7-f23c-4ceb-9dc2-95850af41565)
 
-![Snimka zaslona 2025-01-17 023505](https://github.com/user-attachments/assets/52049c7c-b7a2-41d5-8b79-899a45a088bb)
+![Snimka zaslona 2025-01-17 041636](https://github.com/user-attachments/assets/1f84e67c-2b59-4814-88e3-946c4bcf48a2)
+
 
 </details>
 
