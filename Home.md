@@ -124,7 +124,7 @@ Cilj ispitivanja komponenti je provjera osnovnih funkcionalnosti implementiranih
     "role": "ROLE_ADMIN"
 }."
 
-**1. Trenutni korisnik**
+**4. Interakcija s Postmanom bez validnog cookie-a**
 
  Ulaz: Web Stranica: http://localhost:5173 , 
        Cookie = cookie koji dobijemo nakon sto se ulogiramo sa korisnickim racunom.
@@ -135,18 +135,42 @@ Cilj ispitivanja komponenti je provjera osnovnih funkcionalnosti implementiranih
  1. Pokrenuti aplikaciju
  1. Otvoriti web stranicu aplikacije
  1. Ulogirati se u aplikaciju
- 1. Dobiveni cookie spremiti u postman
- 1. Isprobati GET endpoint /trenutnikorisnik
+ 1. Dobiveni cookie necemo spremiti u postman
+ 1. Isprobati GET endpoint /trenutniucitelj
 
-- **Očekivani izlaz**: "{
-    "id": 1,
-    "name": "Tomo",
-    "email": "tomislavk4444@gmail.com",
-    "picture": "http://example.com/johndoe.jpg",
-    "role": "ROLE_ADMIN"
-}."
+- **Očekivani izlaz**: "
+<!DOCTYPE html>
+<html lang="en">
 
-**1. Trenutni korisnik**
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+	<meta name="description" content="">
+	<meta name="author" content="">
+	<title>Please sign in</title>
+	<link href="https://maxcdn.bootstrapcdn.com/bootstrap/4.0.0-beta/css/bootstrap.min.css" rel="stylesheet"
+		integrity="sha384-/Y6pD6FV/Vv2HJnA6t+vslU6fwYXjCFtcEpHbNJ0lyAFsXTsjBbfaDjzALeQsN6M" crossorigin="anonymous">
+	<link href="https://getbootstrap.com/docs/4.0/examples/signin/signin.css" rel="stylesheet"
+		integrity="sha384-oOE/3m0LUMPub4kaC09mrdEhIc+e3exm4xOGxAmuFXhBNF4hcg/6MiAXAf5p0P56" crossorigin="anonymous" />
+</head>
+
+<body>
+	<div class="container">
+		<h2 class="form-signin-heading">Login with OAuth 2.0</h2>
+		<table class="table table-striped">
+			<tr>
+				<td><a href="/oauth2/authorization/github">GitHub</a></td>
+			</tr>
+			<tr>
+				<td><a href="/oauth2/authorization/google">Google</a></td>
+			</tr>
+		</table>
+	</div>
+</body>
+
+</html>."
+
+**5. Dodavanje ocjene ucitelju**
 
  Ulaz: Web Stranica: http://localhost:5173 , 
        Cookie = cookie koji dobijemo nakon sto se ulogiramo sa korisnickim racunom.
