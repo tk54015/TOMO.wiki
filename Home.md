@@ -255,6 +255,8 @@ public class TryOut {
  1. Kliknuti na "Prijava".
  1. Provjeriti je li prikazana poruka o grešci.
 
+* **Očekivani izlaz**: "Pogrešno korisničko ime ili lozinka."
+
 <details>
   <summary>PRIKAŽI CIJELI KOD</summary>
 
@@ -394,10 +396,7 @@ Session ID: 893aac06ccb3a401c616da98aa91d6f4
 	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:368)
 	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:362)
 	at UI.TryOutFalse.main(TryOutFalse.java:77)
-
-  
-
-* **Očekivani izlaz**: "Pogrešno korisničko ime ili lozinka."
+</details>
 
 ***
 
