@@ -222,14 +222,16 @@ public class TryOut {
 <details>
   <summary>PRIKAŽI SLIKE</summary>
 
-```
 ![Snimka zaslona 2025-01-17 023300](https://github.com/user-attachments/assets/318a335b-7e88-42c2-b30a-86934cb63676)
+
 ![Snimka zaslona 2025-01-17 023347](https://github.com/user-attachments/assets/99217bb8-a8df-4deb-aaba-584c244cd5fe)
+
 ![Snimka zaslona 2025-01-17 023419](https://github.com/user-attachments/assets/01481c62-b3ff-458d-8e10-0e547af6d138)
+
 ![Snimka zaslona 2025-01-17 023443](https://github.com/user-attachments/assets/bf0a5f1e-e34d-4c3f-a836-cd9971c3cec6)
+
 ![Snimka zaslona 2025-01-17 023505](https://github.com/user-attachments/assets/52049c7c-b7a2-41d5-8b79-899a45a088bb)
 
-```
 </details>
 
 ***
