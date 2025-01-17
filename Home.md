@@ -353,9 +353,13 @@ public class TryOutFalse {
 <details>
   <summary>PRIKAŽI SLIKE</summary>
 ![Snimka zaslona 2025-01-17 023300](https://github.com/user-attachments/assets/321b6033-fda0-4614-8a2d-ff58e50062d2)
+
 ![Snimka zaslona 2025-01-17 023347](https://github.com/user-attachments/assets/b61f49d1-01fd-4b93-9e68-4ca46fb34b6d)
+
 ![Snimka zaslona 2025-01-17 023419](https://github.com/user-attachments/assets/fe6ccb1a-b855-49fa-b269-41bd769616cb)
+
 ![Snimka zaslona 2025-01-17 024812](https://github.com/user-attachments/assets/4efd779d-0b10-48e9-9f8a-f82c4709da43)
+
 
 
 </details>
