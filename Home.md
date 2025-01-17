@@ -259,16 +259,103 @@ public class TryOut {
   <summary>PRIKAŽI CIJELI KOD</summary>
 
 ```java
-public class HelloWorld {
-    public static void main(String[] args) {
-        System.out.println("Hello, world!");
-    }
+package UI;
+
+import org.openqa.selenium.firefox.FirefoxDriver;
+import org.openqa.selenium.WebDriver;
+import org.openqa.selenium.WebElement;
+
+import java.time.Duration;
+
+import org.openqa.selenium.By;
+import org.openqa.selenium.Keys;
+import org.openqa.selenium.chrome.ChromeDriver;
+import org.openqa.selenium.chrome.ChromeOptions;
+
+public class TryOutFalse {
+	public static void main(String[] args) {
+
+        // Step 1: Set the path to the ChromeDriver executable
+        System.setProperty("webdriver.chrome.driver", "C:\\131.0.6778.69 chromedriver-win32\\chromedriver-win32\\chromedriver.exe"); // Update with the actual path
+
+        // Step 2: Initialize the WebDriver (ChromeDriver)
+        ChromeOptions options = new ChromeOptions();
+        options.setExperimentalOption("debuggerAddress", "localhost:9222");
+        ChromeDriver driver = new ChromeDriver(options);
+
+		driver.get("https://progici2front-62a5e06d95e8.herokuapp.com/");
+		driver.manage().timeouts().implicitlyWait(Duration.ofMillis(5000));
+		 driver.getTitle();
+		 
+		 //try out Login
+		 driver.findElement(By.xpath("/html/body/div/nav/div/div[2]/a/button")).click();
+		 try {
+			    Thread.sleep(2000); // Wait for 2 seconds
+			} catch (InterruptedException e) {
+			    e.printStackTrace();
+			}
+		 //try out Login
+		 driver.findElement(By.xpath("/html/body/div/div/div/div[3]/a[2]")).click();
+		 try {
+			    Thread.sleep(2000); // Wait for 2 seconds
+			} catch (InterruptedException e) {
+			    e.printStackTrace();
+			}
+		 // Let's Login
+	        WebElement emailField = driver.findElement(By.xpath("/html/body/div[1]/div[1]/div[2]/c-wiz/div/div[2]/div/div/div[1]/form/span/section/div/div/div[1]/div/div[1]/div/div[1]/input"));
+	        
+	        emailField.clear();  // Clear any pre-filled email
+	        emailField.click();  // Make sure the field is focused
+	        emailField.sendKeys("tomislavk4444");  // First part of the email
+	        //emailField.sendKeys(Keys.SHIFT);  // Hold Shift for '@'
+	        emailField.sendKeys("@");  // Type '@' symbol
+	        emailField.sendKeys("gmail.com");  // Rest of the email
+	        try { Thread.sleep(2000); } catch (InterruptedException e) { e.printStackTrace(); }
+		 try {
+			    Thread.sleep(2000); // Wait for 2 seconds
+			} catch (InterruptedException e) {
+			    e.printStackTrace();
+			}
+		 driver.findElement(By.xpath("/html/body/div[1]/div[1]/div[2]/c-wiz/div/div[3]/div/div[1]/div/div/button/span")).click();
+		 try {
+			    Thread.sleep(2000); // Wait for 2 seconds
+			} catch (InterruptedException e) {
+			    e.printStackTrace();
+			}
+		 //Lets Login
+		 driver.findElement(By.xpath("/html/body/div[1]/div[1]/div[2]/c-wiz/div/div[2]/div/div/div[1]/form/span/section[2]/div/div/div[1]/div[1]/div/div/div/div/div[1]/div/div[1]/input")).sendKeys("Kriva");
+		 try {
+			    Thread.sleep(2000); // Wait for 2 seconds
+			} catch (InterruptedException e) {
+			    e.printStackTrace();
+			}
+		 driver.findElement(By.xpath("/html/body/div[1]/div[1]/div[2]/c-wiz/div/div[3]/div/div[1]/div/div/button/span")).click();
+		 try {
+			    Thread.sleep(2000); // Wait for 2 seconds
+			} catch (InterruptedException e) {
+			    e.printStackTrace();
+			}
+		 driver.findElement(By.xpath("/html/body/div[1]/div[1]/div[2]/c-wiz/div/div[3]/div/div/div[2]/div/div/button/span")).click();
+		 try {
+			    Thread.sleep(2000); // Wait for 2 seconds
+			} catch (InterruptedException e) {
+			    e.printStackTrace();
+			}
+	
+	
+	
+	}
+
 }
 ```
 </details>
 
 <details>
   <summary>PRIKAŽI SLIKE</summary>
+![Snimka zaslona 2025-01-17 023300](https://github.com/user-attachments/assets/321b6033-fda0-4614-8a2d-ff58e50062d2)
+![Snimka zaslona 2025-01-17 023347](https://github.com/user-attachments/assets/b61f49d1-01fd-4b93-9e68-4ca46fb34b6d)
+![Snimka zaslona 2025-01-17 023419](https://github.com/user-attachments/assets/fe6ccb1a-b855-49fa-b269-41bd769616cb)
+![Snimka zaslona 2025-01-17 024812](https://github.com/user-attachments/assets/4efd779d-0b10-48e9-9f8a-f82c4709da43)
 
 
 </details>
