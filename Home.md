@@ -111,17 +111,17 @@ Npr. Detaljan opis koraka koje Selenium izvršava:
 
   1.  Pokrenuti aplikaciju.
 
-  2.  Kliknuti na "Prijava".
+  1.  Kliknuti na "Prijava".
 
-  3.  Unijeti korisničko ime i lozinku.
+  1.  Unijeti korisničko ime i lozinku.
 
-  4.  Kliknuti na "Prijava".
+  1.  Kliknuti na "Prijava".
 
-  5.  Provjeriti je li korisnik preusmjeren na početnu stranicu.
+  1.  Provjeriti je li korisnik preusmjeren na početnu stranicu.
 
 - **Očekivani izlaz**: "Prijava uspješna."
 <details>
-  <summary>**PRIKAŽI CIJELI KOD**</summary>
+  <summary>PRIKAŽI CIJELI KOD</summary>
 
 ```java
 public class HelloWorld {
