@@ -109,7 +109,10 @@ Npr. Detaljan opis koraka koje Selenium izvršava:
 
 - **Koraci**:
 
-  1.  Pokrenuti aplikaciju.
+  1.  Pokrenuti aplikaciju. 
+1. assa
+1. aas
+1. aas
 
   1.  Kliknuti na "Prijava".
 
