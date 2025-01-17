@@ -145,6 +145,17 @@ public class HelloWorld {
 
 1. Provjeriti je li prikazana poruka o grešci.
 
+<details>
+  <summary>Click to view code</summary>
+
+```java
+public class HelloWorld {
+    public static void main(String[] args) {
+        System.out.println("Hello, world!");
+    }
+}
+</details>
+
 * **Očekivani izlaz**: "Pogrešno korisničko ime ili lozinka."
 
 **Prezentacija rezultata**
